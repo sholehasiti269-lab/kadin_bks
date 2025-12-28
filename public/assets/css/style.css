@@ -1,0 +1,697 @@
+/* ================================
+   TENTANG KADIN PAGE STYLE
+================================== */
+
+.tentang-kadin {
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.profil-container {
+    display: flex;
+    justify-content: center;
+}
+
+.profil-kadin-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    text-align: center;
+}
+
+.profil-frame {
+    width: 200px;
+    height: 200px;
+    background: #ffe5c4;
+    border: 8px solid #ffb773;
+    border-radius: 40px;
+    margin: 0 auto 20px;
+    overflow: hidden;
+}
+
+.profil-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profil-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.profil-text {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+@media screen and (max-width: 992px) {
+    .profil-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .profil-kadin-card,
+    .deskripsi-kadin-card {
+        width: 100%;
+        max-width: unset;
+    }
+
+    .deskripsi-kadin-card {
+        margin-top: 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .berita-img {
+        height: 280px;
+    }
+
+    .search-wrapper {
+        width: 90%;
+        flex-direction: column;
+    }
+
+    .search-btn {
+        width: 100%;
+    }
+}
+
+/* =========================
+   NAVBAR - KADIN
+========================= */
+.navbar-custom {
+    background-color: #011031ff;
+    padding: 15px 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none !important;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+}
+
+.logo-text-nav {
+    color: #f8f8f6ff;
+    font-weight: 800;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.nav-menu a:hover {
+    color: #ffd700;
+}
+
+.daftar-anggota {
+    background: #ffd700;
+    color: #003366 !important;
+    border-radius: 50px;
+    padding: 8px 20px !important;
+}
+
+/* ================= HERO ================= */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.bg-slideshow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 2s ease-in-out;
+    filter: brightness(0.4) contrast(1.1);
+}
+
+.slide.active {
+    opacity: 1 !important;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    width: 90%;
+}
+
+/* ================= ANIMASI ================= */
+.hero-line h1,
+.hero-line h2,
+.btn-lebih-lanjut {
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: 900;
+    letter-spacing: 3px;
+    background: linear-gradient(to bottom, #fff3b0 0%, #ffd700 50%, #b8860b 100%);
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(2px 4px 6px rgba(0, 0, 0, 0.5));
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeInUp 1.2s ease forwards;
+}
+
+.line-1 {
+    font-size: 4.5rem;
+    animation-delay: 0.3s;
+}
+
+.line-2 {
+    font-size: 3.5rem;
+    animation-delay: 0.6s;
+}
+
+.line-3 {
+    font-size: 3.5rem;
+    animation-delay: 0.9s;
+}
+
+.btn-lebih-lanjut {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 40px;
+    background: #ffd700;
+    color: #000;
+    text-decoration: none;
+    border-radius: 50px;
+    animation-delay: 1.2s;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= DROPDOWN ================= */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: white;
+    min-width: 200px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    top: 100%;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    color: #333 !important;
+    padding: 10px;
+    display: block;
+    text-transform: none;
+}
+
+/* ================= CARD ================= */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2) !important;
+}
+
+.news-card {
+    overflow: hidden;
+}
+
+.news-card img {
+    transition: transform 0.5s ease;
+}
+
+.news-card:hover img {
+    transform: scale(1.05);
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: #011031ff;
+    color: white;
+    padding: 10px 0;
+    font-size: 15px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    margin-top: 10px;
+    padding-top: 10px;
+    text-align: center;
+    font-size: 10px;
+}
+
+/* =========================
+   HALAMAN TENTANG KADIN
+========================= */
+
+.tentang-kadin {
+    margin-top: 90px;
+}
+
+/* =========================
+   HERO SECTION - KADIN
+========================= */
+.tk-hero {
+    background: linear-gradient(180deg, #ffffff 0%, #020b4d 100%);
+    color: #ffffff;
+    padding: 100px 0 50px;
+    /* atas lebih kecil */
+    min-height: 60vh;
+    /* tidak terlalu tinggi */
+    display: flex;
+    align-items: center;
+}
+
+/* Logo di Hero */
+.hero-logo {
+    height: 85px;
+    margin-bottom: 12px;
+}
+
+/* PROFIL */
+.tk-profil {
+    padding: 80px 0;
+}
+
+.profil-card {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.kadin-logo {
+    height: 80px;
+    margin-bottom: 15px;
+}
+
+.kadin-img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.profil-text h2 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* VISI MISI */
+.tk-visi-misi {
+    background: #f7f9fc;
+    padding: 70px 0;
+}
+
+.vm-card {
+    background: #fff;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    height: 100%;
+}
+
+/* PERAN */
+.tk-peran {
+    padding: 70px 0;
+}
+
+.peran-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.peran-card:hover {
+    transform: translateY(-6px);
+}
+
+/* CTA */
+.tk-cta {
+    background: linear-gradient(135deg, #031a44, #061a38);
+    color: #fff;
+    padding: 80px 0;
+}
+
+/* Warna Dasar */
+.bg-navy {
+    background-color: #020b4d;
+}
+
+/* Visi Misi Dark Section */
+.tk-visi-misi-dark {
+    background: linear-gradient(rgba(3, 26, 68, 0.95), rgba(3, 26, 68, 0.95)), url('/assets/images/public/bg3.jpeg');
+    color: white;
+    padding: 80px 0;
+}
+
+.tk-visi-misi-dark p {
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Garis Oranye */
+.orange-line {
+    width: 80px;
+    height: 4px;
+    background-color: #ffc107;
+    margin-top: 10px;
+}
+
+/* Footer Styles */
+.tk-footer {
+    background-color: #fff;
+    border-top: 1px solid #eee;
+}
+
+.tk-footer h6 {
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+.footer-bottom {
+    background-color: #031a44;
+    letter-spacing: 1px;
+}
+
+/* Hover effect untuk link footer */
+.tk-footer a:hover {
+    color: #0b5ed7 !important;
+}
+
+/* =========================
+ ORANGE LINE
+========================= */
+.orange-line {
+    width: 70px;
+    height: 4px;
+    background: orange;
+}
+
+/* =========================
+ SLIDER WRAPPER
+========================= */
+.slider-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Track */
+.slider-track {
+    display: flex;
+    gap: 40px;
+    overflow: hidden;
+    scroll-behavior: smooth;
+    max-width: 600px;
+}
+
+/* Item angka */
+.slider-item {
+    min-width: 60px;
+    font-size: 18px;
+    color: #999;
+    cursor: pointer;
+}
+
+.slider-item.active {
+    color: #000;
+    font-weight: bold;
+    border-bottom: 3px solid orange;
+    padding-bottom: 5px;
+}
+
+/* Item text */
+.slider-item-text {
+    min-width: 240px;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 14px;
+    color: #999;
+}
+
+.slider-item-text.active {
+    color: #0b5ed7;
+    border-bottom: 3px solid #0b5ed7;
+    padding-bottom: 5px;
+}
+
+/* =========================
+ BUTTON SLIDER
+========================= */
+.slider-btn {
+    background: none;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: #999;
+    padding: 0 15px;
+}
+
+.slider-btn:hover {
+    color: #000;
+}
+
+/* =========================
+ Tampilan ketua umum
+========================= */
+/* Container Utama */
+.ketua-section {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+/* Kotak Judul (Header Card) */
+.ketua-title {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    /* Shadow lembut */
+    margin-bottom: 50px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ketua-title h3 {
+    color: #002147;
+    /* Biru Navy */
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+/* Garis Orange di Bawah Judul */
+.title-line {
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #ffb400;
+    /* Warna Kuning/Orange Kadin */
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+/* Card Foto */
+.foto-wrapper {
+    background-color: #ffc107;
+    /* Placeholder kuning sesuai gambar */
+    border-radius: 12px;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+    /* Biar kotak sempurna */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.foto-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Styling Teks Informasi */
+.section-label {
+    color: #002147;
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.nama-ketua {
+    color: #6c757d;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #dee2e6;
+    padding-bottom: 10px;
+}
+
+.deskripsi {
+    color: #444;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 25px;
+}
+
+.info-list p {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #f8f9fa;
+    padding-bottom: 5px;
+}
+
+.info-list strong {
+    color: #002147;
+    display: inline-block;
+    width: 130px;
+    /* Merapikan titik dua agar sejajar */
+}
+
+/* =========================
+ program
+========================= */
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* OFFSET NAVBAR */
+body {
+    padding-top: 80px;
+}
+
+/* HERO */
+.hero-image {
+    height: 420px;
+    width: 100%;
+    overflow: hidden;
+    margin-top: -80px;
+}
+
+.hero-overlay {
+    background: rgba(0, 31, 63, 0.65);
+    backdrop-filter: blur(1px);
+}
+
+/* CONTENT POSITION */
+.container-content {
+    margin-top: -120px;
+    position: relative;
+    z-index: 10;
+}
+
+/* TITLE BOX */
+.main-title-box {
+    background: white;
+    padding: 50px 20px;
+    border-radius: 16px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* COLORS */
+.text-navy {
+    color: #011031;
+}
+
+/* CARD */
+.card-program {
+    border: none;
+    border-radius: 14px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-program:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* BORDER TOP */
+.border-top-orange {
+    border-top: 5px solid #fd7e14;
+}
+
+.border-top-blue {
+    border-top: 5px solid #0d6efd;
+}
+
+.border-top-green {
+    border-top: 5px solid #198754;
+}

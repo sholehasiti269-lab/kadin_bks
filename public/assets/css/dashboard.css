@@ -1,0 +1,447 @@
+/* =========================================================
+    RESET
+========================================================= */
+body {
+    margin: 0;
+    padding: 0;
+    background: #f5f6fa;
+    font-family: Arial, sans-serif;
+}
+
+/* =========================================================
+    WARNA KADIN (UTILITY CLASSES)
+========================================================= */
+.text-kadin-blue { color: #031a44 !important; }
+.bg-kadin-yellow { background-color: #ffcc00 !important; }
+.bg-kadin-red { background-color: #dc3545 !important; }
+.bg-kadin-blue { background-color: #031a44 !important; }
+.btn-kadin-edit {
+    background-color: #ffcc00 !important; 
+    color: #031a44 !important; 
+    border: none;
+    font-weight: bold;
+    padding: 8px 20px; 
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.btn-kadin-edit:hover {
+    background-color: #ffc42e !important;
+}
+.btn-kadin-red {
+    background-color: #dc3545 !important; 
+    color: white !important;
+    border-radius: 5px !important;
+    font-weight: bold;
+    border: none;
+    padding: 8px 18px; 
+}
+.btn-dark-kadin {
+    background-color: #031a44 !important; 
+    color: white !important;
+    font-weight: bold;
+    border-radius: 8px !important;
+    padding: 10px 40px !important;
+    transition: background-color 0.3s;
+}
+.btn-dark-kadin:hover {
+    background-color: #002d6b !important;
+}
+
+/* =========================================================
+    TOP NAVBAR
+========================================================= */
+.topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 70px;
+    background: #031a44;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    z-index: 200;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+}
+
+.topbar .logo-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.topbar .logo-header img {
+    width: 50px;
+}
+
+.topbar .kadin-title {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.topbar .admin-name {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* =========================================================
+    LAYOUT
+========================================================= */
+.layout {
+    display: flex;
+    padding-top: 70px;
+}
+
+/* =========================================================
+    SIDEBAR (LEBAR 320PX)
+========================================================= */
+.sidebar {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 320px; 
+    height: calc(100vh - 70px);
+    background: #031a44;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding-top: 20px;
+    overflow-y: auto;
+}
+
+.profile-section {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile-circle {
+    width: 70px;
+    height: 70px;
+    background: white;
+    border-radius: 50%;
+    margin: 0 auto 8px;
+    overflow: hidden;
+}
+
+.profile-circle img {
+    width: 100%;
+}
+
+.profile-section h4 {
+    margin: 5px 0;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-item a {
+    color: #d8d8d8;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    padding: 14px 25px;
+    text-decoration: none;
+    font-size: 18px; 
+}
+
+.menu-item.has-submenu a {
+    justify-content: space-between;
+}
+
+.menu-item.active,
+.menu-item.current {
+    background: #002d6b;
+    border-left: 4px solid #ffcc00;
+}
+
+.menu-item.active > a,
+.menu-item.current > a {
+    color: white;
+    font-weight: bold;
+}
+
+/* ===========================
+    SUBMENU
+=========================== */
+.submenu {
+    background: #05205a;
+    display: none;
+    flex-direction: column;
+}
+
+.submenu-item {
+    padding: 12px 45px;
+    padding-left: 65px; 
+    display: block;
+    font-size: 16px; 
+    color: #eaeaea;
+    text-decoration: none;
+}
+
+.submenu-item:hover {
+    background: #003b80;
+    color: white;
+}
+
+.submenu-item.active-item {
+    background: #ffb100;
+    color: white !important;
+    font-weight: bold;
+    border-right: 4px solid white;
+}
+
+/* =========================================================
+    LOGOUT BUTTON
+========================================================= */
+.logout-link {
+    padding: 14px 25px;
+    color: #ff6b6b !important;
+    text-decoration: none;
+    margin-top: 50px;
+    margin-bottom: 30px; 
+    border: 1px solid #ff6b6b; 
+    border-radius: 5px;
+    text-align: center;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.logout-link:hover {
+    background-color: #ff6b6b; 
+    color: white !important; 
+}
+
+/* =========================================================
+    CONTENT
+========================================================= */
+.content {
+    margin-left: 320px; 
+    flex-grow: 1; 
+    padding: 40px; 
+}
+
+.main-container {
+    max-width: 1400px; 
+    margin: 0 auto; 
+    padding: 0 10px; 
+}
+
+
+.section-title {
+    font-size: 24px; 
+    font-weight: bold;
+    margin-bottom: 25px; 
+}
+
+/* =========================================================
+    CARDS GRID (Dashboard)
+========================================================= */
+.bg-info-light { background-color: #e6f6f7 !important; } 
+.bg-warning-light { background-color: #fffbe6 !important; } 
+.bg-primary-light { background-color: #e6e9ff !important; } 
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px; 
+    margin-bottom: 45px;
+}
+
+.cards-grid .card {
+    height: auto; 
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+    border: 1px solid #ddd;
+    border-left: 5px solid; 
+    transition: transform 0.3s;
+}
+
+.cards-grid .card:hover {
+    transform: translateY(-3px);
+}
+
+.card-icon-wrapper {
+    padding: 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-1 { border-color: #009aad !important; } 
+.card-2 { border-color: #ffcc00 !important; } 
+.card-3 { border-color: #003b7a !important; } 
+
+.card-number {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+/* =========================================================
+    KETUA UMUM & FORM EDIT STYLES
+========================================================= */
+.jabatan-text-style {
+    font-weight: 500;
+    font-size: 16px; 
+    color: #888;
+}
+
+/* --- Foto Profil Besar (Ketua Umum) --- */
+.profile-photo-lg {
+    width: 200px;
+    height: 200px;
+    background: #e9ecef;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-photo-lg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* --- NARASI CARD (PUTIH) --- */
+.description-box-white {
+    background-color: #ffffff;
+    border-radius: 10px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); 
+    padding: 30px !important; 
+    margin-bottom: 30px;
+}
+
+/* --- KOTAK DETAIL PRIBADI (KUNING) --- */
+.detail-box-light-yellow {
+    background-color: #ffb100; 
+    border-radius: 8px; 
+    padding: 20px 30px !important; 
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+}
+
+.detail-box-light-yellow p.h5 {
+    font-size: 18px; 
+    font-weight: 600;
+    color: #031a44; 
+}
+
+.detail-label-style {
+    font-weight: 500; 
+    font-size: 12px;
+    color: #031a44; 
+    margin-bottom: 5px !important;
+    text-transform: uppercase;
+}
+
+/* --- FORM INPUT --- */
+.input-kadin-yellow {
+    background-color: #ffe08a !important; 
+    border: 1px solid #ffcc00 !important;
+    border-radius: 8px !important;
+    padding: 10px 15px !important;
+    font-size: 16px !important;
+    color: #031a44 !important;
+}
+
+.input-kadin-yellow:focus {
+    box-shadow: 0 0 0 0.2rem rgba(255, 204, 0, 0.5) !important;
+}
+
+/* =========================================================
+    STRUKTUR ORGANISASI STYLES (Tabs & Cards)
+========================================================= */
+.nav-kadin .nav-link {
+    background-color: #e9ecef; 
+    color: #031a44; 
+    font-weight: 600;
+    margin-right: 10px;
+    border: none;
+    border-radius: 5px 5px 0 0;
+    transition: all 0.3s;
+    padding: 10px 20px;
+}
+
+.nav-kadin .nav-link.active {
+    background-color: #ffcc00 !important; 
+    color: #031a44 !important; 
+    border-bottom: 3px solid #002d6b; 
+}
+
+.nav-kadin .nav-link:hover:not(.active) {
+    background-color: #f8d46a; 
+}
+
+.anggota-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); 
+    gap: 20px;
+    padding: 30px 0;
+}
+
+.anggota-card {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.anggota-photo-circle {
+    width: 100px;
+    height: 100px;
+    background: #e9ecef;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+    overflow: hidden;
+    border: 3px solid #ffcc00; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.anggota-photo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.anggota-card .name {
+    font-weight: bold;
+    font-size: 16px;
+    color: #031a44;
+    margin-bottom: 5px;
+}
+
+.anggota-card .jabatan {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.3;
+}
+
+/* =========================================================
+    TABLE STYLES (Peraturan & Pedoman)
+========================================================= */
+.table thead th {
+    border: none;
+    font-weight: bold;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.table tbody tr {
+    transition: background-color 0.2s;
+}
+
+.table tbody tr:hover {
+    background-color: #f0f0f0; 
+}
